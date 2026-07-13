@@ -1,0 +1,37 @@
+section,metric,value,unit,classification
+Run overview,Target,Legacy WCF,,Context
+Run overview,Hosting stack,System.ServiceModel,,Context
+Run overview,Target framework,net48,,Context
+Run overview,Binding,basicHttpBinding,,Context
+Run overview,Contract strategy,shared contract assembly,,Context
+Run overview,Started at,2026-07-10T12:00:00.0000000+00:00,,Context
+Run overview,Machine,build-agent,,Context
+Run overview,Notes,baseline,,Context
+Workload,Scenario,GetCustomer,,Configuration
+Workload,Concurrency,4,workers,Configuration
+Workload,Warm-up duration,1.00,seconds,Configuration
+Workload,Configured measured duration,10.00,seconds,Configuration
+Workload,Actual measured duration,2.00,seconds,Measured
+Workload,Request timeout,2.00,seconds,Configuration
+Request outcomes,Requests attempted,3,requests,Derived
+Request outcomes,Successful requests,1,requests,Derived
+Request outcomes,Failed requests,1,requests,Derived
+Request outcomes,Timed-out requests,1,requests,Derived
+Request outcomes,Successful requests/sec,0.50,requests/second,Derived
+Successful-request latency,Minimum,10.00,milliseconds,Derived
+Successful-request latency,Average,25.00,milliseconds,Derived
+Successful-request latency,p50,20.00,milliseconds,Derived
+Successful-request latency,p95,42.50,milliseconds,Derived
+Successful-request latency,p99,42.50,milliseconds,Derived
+Successful-request latency,Maximum,42.50,milliseconds,Derived
+Server-process metrics,Sample count,1,samples,Derived
+Server-process metrics,Average process CPU,12.50,percent,Derived
+Server-process metrics,Peak process CPU,12.50,percent,Derived
+Server-process metrics,Average private memory,96.00,MB,Derived
+Server-process metrics,Peak private memory,96.00,MB,Derived
+Server-process metrics,Average working-set memory,128.00,MB,Derived
+Server-process metrics,Peak working-set memory,128.00,MB,Derived
+Server-process metrics,Average thread count,24.00,threads,Derived
+Server-process metrics,Peak thread count,24,threads,Derived
+Server-process metrics,Process uptime at first sample,300.00,seconds,Measured
+Server-process metrics,Process uptime at last sample,300.00,seconds,Measured

@@ -1,0 +1,13 @@
+<Solution>
+  <Project Path="src\WcfPerformanceLab.Contracts\WcfPerformanceLab.Contracts.csproj" />
+  <Project Path="src\WcfPerformanceLab.WcfClient\WcfPerformanceLab.WcfClient.csproj" />
+  <Project Path="src\WcfPerformanceLab.Benchmarking\WcfPerformanceLab.Benchmarking.csproj" />
+  <Project Path="src\WcfPerformanceLab.Metrics\WcfPerformanceLab.Metrics.csproj" />
+  <Project Path="src\WcfPerformanceLab.Reporting\WcfPerformanceLab.Reporting.csproj" />
+  <Project Path="tests\WcfPerformanceLab.Contracts.Tests\WcfPerformanceLab.Contracts.Tests.csproj" />
+  <Project Path="tests\WcfPerformanceLab.WcfClient.Tests\WcfPerformanceLab.WcfClient.Tests.csproj" />
+  <Project Path="tests\WcfPerformanceLab.Benchmarking.Tests\WcfPerformanceLab.Benchmarking.Tests.csproj" />
+  <Project Path="tests\WcfPerformanceLab.Metrics.Tests\WcfPerformanceLab.Metrics.Tests.csproj" />
+  <Project Path="tests\WcfPerformanceLab.Reporting.Tests\WcfPerformanceLab.Reporting.Tests.csproj" />
+  <Project Path="tests\WcfPerformanceLab.Performance.Tests\WcfPerformanceLab.Performance.Tests.csproj" />
+</Solution>

@@ -1,0 +1,4 @@
+sequence,timestamp_utc,process_cpu_percent,private_memory_mb,working_set_memory_mb,thread_count,process_uptime_seconds
+1,2026-07-13T10:00:01.0000000+00:00,12.50,96.00,128.00,20,301.00
+2,2026-07-13T10:00:02.0000000+00:00,18.75,98.50,131.25,22,302.00
+3,2026-07-13T10:00:03.0000000+00:00,15.63,99.25,130.75,21,303.00

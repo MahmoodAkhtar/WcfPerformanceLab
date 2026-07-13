@@ -1,0 +1,4 @@
+sequence,started_at_utc,elapsed_ms,outcome,error_type,error_message
+1,2026-07-13T10:00:00.0000000+00:00,10.00,Successful,,
+2,2026-07-13T10:00:00.0200000+00:00,20.00,Failed,InvalidOperationException,"service returned an invalid, ""unexpected"" response"
+3,2026-07-13T10:00:00.0400000+00:00,2000.00,TimedOut,OperationCanceledException,The request exceeded the configured timeout.
